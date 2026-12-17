@@ -54,6 +54,7 @@
   /* HERO SECTION */
 .hero {
     min-height: 100vh;
+    min-height: 100dvh; /* the visible screen on phones, so the bottom link is not hidden behind the browser bar */
     width: 100%;
     position: relative;
     display: flex;
@@ -156,6 +157,9 @@
     padding: 4px 0;
     box-shadow: 0 4px 12px rgba(0,0,0,0.5);
   }
+
+  /* Language selector switched off for now (English only). To bring it back, remove the "hidden" attribute from the .lang-bar element. */
+  .lang-bar[hidden] { display: none; }
 
   .lang-btn {
     background: transparent;
@@ -338,6 +342,16 @@
     .om-divider { position: relative; left: auto; transform: none; }
     .lang-bar { position: relative; right: auto; width: 100%; justify-content: center; }
     .temple-title { white-space: normal; line-height: 1.2; }
+    /* phones: keep the title and tagline above the Lord's face, and lift the button and link off the bottom edge */
+    .top-header-area { padding: 10px 20px 4px; margin-top: 6px; }
+    .hero .main-title-container { margin-top: 0; }
+    .bottom-area { padding-bottom: 30px; padding-bottom: clamp(30px, 6.5svh, 60px); }
+    .divine-btn { margin-bottom: 18px; }
+  }
+
+  /* short phones: the picture is smaller there, so keep the tagline on one line above the Lord's crown */
+  @media (min-width: 360px) and (max-width: 650px) and (max-height: 620px) {
+    .sacred-tagline { font-size: clamp(12.5px, 3.5vw, 16px); letter-spacing: 0.5px; max-width: 100%; white-space: nowrap; }
   }
 
   /* Animations */
@@ -384,7 +398,7 @@
       <span class="dots">----- • -----</span>
     </div>
 
-    <div class="lang-bar">
+    <div class="lang-bar" hidden>
       <button class="lang-btn" data-lang="ml">Malayalam</button>
       <button class="lang-btn" data-lang="hi">हिन्दी</button>
       <button class="lang-btn" data-lang="ta">தமிழ்</button>

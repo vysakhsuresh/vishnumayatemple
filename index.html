@@ -135,14 +135,13 @@
     opacity: 0.8;
   }
 
+  /* The Om is an inline drawing (same letterform on every device); its box keeps the old 43px line height so nothing below moves. */
   .om-divider .om-symbol {
-    font-size: 32px;
-    font-family: 'Tiro Devanagari Hindi', serif;
-    background: linear-gradient(to bottom, #FFE8A1 0%, #D4AF37 50%, #AA7C11 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.8));
+    display: block;
+    box-sizing: border-box;
+    height: 43px;
+    padding-top: 1.43px;
+    line-height: 0;
   }
 
   /* LANGUAGE BAR */
@@ -405,7 +404,7 @@
   <div class="top-header-area">
     <div class="om-divider">
       <span class="dots">----- • -----</span>
-      <span class="om-symbol">ॐ</span>
+      <span class="om-symbol"><svg style="display:block;width:36.00px;height:28.67px;margin:0 auto" viewBox="-17 -17 1065.3 848.3" role="img" aria-label="Om" focusable="false"><defs><linearGradient id="om-h-g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="799"><stop offset="0" stop-color="#FFE8A1"/><stop offset="0.35" stop-color="#E9C46A"/><stop offset="0.7" stop-color="#D4AF37"/><stop offset="1" stop-color="#AA7C11"/></linearGradient><path id="om-h-p" d="M507 304Q529 324 518 367.5Q507 411 469 451Q506 459 538 449Q570 439 588 424.5Q606 410 640 378Q648 370 667 351.5Q686 333 696.5 323.5Q707 314 723 302Q739 290 753 285Q767 280 782 281Q809 282 898.5 356Q988 430 1025 470Q1029 479 1031 498Q1033 517 1022 545.5Q1011 574 995 601Q979 628 947.5 652.5Q916 677 877 688Q848 696 803.5 675Q759 654 689 604L707 583Q793 617 856.5 587Q920 557 922.5 503Q925 449 887 407Q866 390 844.5 387.5Q823 385 804.5 394Q786 403 765.5 419.5Q745 436 728.5 453Q712 470 691.5 488Q671 506 655 515Q638 521 609.5 521.5Q581 522 535.5 508Q490 494 450 469L438 478Q470 499 488 512.5Q506 526 530 555Q554 584 566 617Q577 646 555 679Q533 712 493 736.5Q453 761 405 779.5Q357 798 316 799Q275 800 250 787Q198 752 144 699Q90 646 0 544L21 519Q110 606 156 638Q280 724 367 675Q399 657 417.5 629.5Q436 602 433.5 566.5Q431 531 400 501Q339 531 268 530L214 437Q268 437 309.5 424Q351 411 372.5 390.5Q394 370 403.5 346.5Q413 323 408 300Q403 277 387 260Q360 230 321 237.5Q282 245 246.5 270Q211 295 178 333L81 266Q136 212 205 176.5Q274 141 304 158Q421 225 507 304M437 183L407 149L432 124Q443 135 461 151.5Q479 168 516 195.5Q553 223 570 223Q598 223 639 195.5Q680 168 707 141L735 113L794 175Q790 180 782.5 187.5Q775 195 751 214Q727 233 703.5 247.5Q680 262 646.5 274Q613 286 582 286Q554 286 510.5 251.5Q467 217 437 183M586 152Q532 127 506 74Q508 57 537.5 30.5Q567 4 584 0Q639 24 663 75Q647 120 586 152"/><clipPath id="om-h-c"><use href="#om-h-p"/></clipPath><clipPath id="om-h-u"><use href="#om-h-p" transform="translate(0 -14.45)"/></clipPath></defs><use href="#om-h-p" transform="translate(0 15.3)" fill="#2A1604" stroke="#2A1604" stroke-width="34" stroke-linejoin="round"/><use href="#om-h-p" fill="#2A1604" stroke="#2A1604" stroke-width="34" stroke-linejoin="round"/><use href="#om-h-p" fill="#FFF4C4"/><g clip-path="url(#om-h-c)"><use href="#om-h-p" transform="translate(0 14.45)" fill="#AA7C11"/><g clip-path="url(#om-h-u)"><use href="#om-h-p" transform="translate(0 14.45)" fill="url(#om-h-g)"/></g></g></svg></span>
       <span class="dots">----- • -----</span>
     </div>
 
@@ -567,7 +566,7 @@
     }
     
     modalCard.innerHTML = `
-      <div style="font-size: 3rem; color: #D4AF37; margin-bottom: 15px; font-family: 'Tiro Devanagari Hindi', serif;">ॐ</div>
+      <div style="box-sizing: border-box; height: 64px; padding-top: 3.17px; margin-bottom: 15px; line-height: 0;"><svg style="display:block;width:52.00px;height:41.41px;margin:0 auto" viewBox="-17 -17 1065.3 848.3" role="img" aria-label="Om" focusable="false"><defs><linearGradient id="om-m-g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="799"><stop offset="0" stop-color="#FFE8A1"/><stop offset="0.35" stop-color="#E9C46A"/><stop offset="0.7" stop-color="#D4AF37"/><stop offset="1" stop-color="#AA7C11"/></linearGradient><path id="om-m-p" d="M507 304Q529 324 518 367.5Q507 411 469 451Q506 459 538 449Q570 439 588 424.5Q606 410 640 378Q648 370 667 351.5Q686 333 696.5 323.5Q707 314 723 302Q739 290 753 285Q767 280 782 281Q809 282 898.5 356Q988 430 1025 470Q1029 479 1031 498Q1033 517 1022 545.5Q1011 574 995 601Q979 628 947.5 652.5Q916 677 877 688Q848 696 803.5 675Q759 654 689 604L707 583Q793 617 856.5 587Q920 557 922.5 503Q925 449 887 407Q866 390 844.5 387.5Q823 385 804.5 394Q786 403 765.5 419.5Q745 436 728.5 453Q712 470 691.5 488Q671 506 655 515Q638 521 609.5 521.5Q581 522 535.5 508Q490 494 450 469L438 478Q470 499 488 512.5Q506 526 530 555Q554 584 566 617Q577 646 555 679Q533 712 493 736.5Q453 761 405 779.5Q357 798 316 799Q275 800 250 787Q198 752 144 699Q90 646 0 544L21 519Q110 606 156 638Q280 724 367 675Q399 657 417.5 629.5Q436 602 433.5 566.5Q431 531 400 501Q339 531 268 530L214 437Q268 437 309.5 424Q351 411 372.5 390.5Q394 370 403.5 346.5Q413 323 408 300Q403 277 387 260Q360 230 321 237.5Q282 245 246.5 270Q211 295 178 333L81 266Q136 212 205 176.5Q274 141 304 158Q421 225 507 304M437 183L407 149L432 124Q443 135 461 151.5Q479 168 516 195.5Q553 223 570 223Q598 223 639 195.5Q680 168 707 141L735 113L794 175Q790 180 782.5 187.5Q775 195 751 214Q727 233 703.5 247.5Q680 262 646.5 274Q613 286 582 286Q554 286 510.5 251.5Q467 217 437 183M586 152Q532 127 506 74Q508 57 537.5 30.5Q567 4 584 0Q639 24 663 75Q647 120 586 152"/><clipPath id="om-m-c"><use href="#om-m-p"/></clipPath><clipPath id="om-m-u"><use href="#om-m-p" transform="translate(0 -14.45)"/></clipPath></defs><use href="#om-m-p" transform="translate(0 15.3)" fill="#2A1604" stroke="#2A1604" stroke-width="34" stroke-linejoin="round"/><use href="#om-m-p" fill="#2A1604" stroke="#2A1604" stroke-width="34" stroke-linejoin="round"/><use href="#om-m-p" fill="#FFF4C4"/><g clip-path="url(#om-m-c)"><use href="#om-m-p" transform="translate(0 14.45)" fill="#AA7C11"/><g clip-path="url(#om-m-u)"><use href="#om-m-p" transform="translate(0 14.45)" fill="url(#om-m-g)"/></g></g></svg></div>
       <h2 style="color: #FFFDE4; font-size: 1.6rem; margin-bottom: 20px; font-weight: 500; letter-spacing: 1px;">${modalTitle}</h2>
       <p style="color: #D4C3A3; line-height: 1.6; font-size: 1rem; margin-bottom: 35px; font-family: inherit;">${modalMsg}</p>
       <button id="modalEnterDeepBtn" style="background: rgba(30,20,10,0.8); border: 1px solid #C19A5B; padding: 12px 30px; border-radius: 4px; color: #FCE19B; font-family: 'Cinzel', serif; font-size: 0.95rem; cursor: pointer; transition: all 0.3s;">${closeBtnText}</button>
